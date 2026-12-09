@@ -3,4 +3,4 @@
 ##Pending Tasks
 [] Read Git Documentation
 [] Practice git commit
-[] git diff
+[]learn git diff
