@@ -1,6 +1,6 @@
 #Student Task Tracker
 
 ##Pending Tasks
-[] Read Git Documentation
-[] Practice git commit
-[]learn git diff
+[]Read Git Documentation
+[]Practice git commit 
+[]Learn git diff
