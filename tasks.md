@@ -2,4 +2,4 @@
 
 ##Pending Tasks
 [] Read Git Documentation
-[] Practice git commitgi
+[] Practice git commit
